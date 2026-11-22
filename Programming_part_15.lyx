@@ -1,0 +1,1435 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrartcl
+\begin_preamble
+% SPDX-FileCopyrightText: 2026 JM van Schalkwyk
+% SPDX-License-Identifier: LicenseRef-Zyzyxia-1
+
+% for: LaTeX DogWagger version=`4.0.1' fileTarget=`code/part_15_trivial.whole' startComment=`==' noWarn=`yes'
+%========================================================================
+% LaTeX Dogwagger takes LaTeX files and pulls out verbatim comments,    %
+% concatenating the text enclosed in these verbatim comments            %
+% into executable code. Copyright (C) J van Schalkwyk, 2005.            %
+% LaTeX Dogwagger is made available under the GNU Public Licence (GPL). %
+% To NOT include a particular verbatim section, a comment line          %
+%   containing the text: DogWagger dogsAllowed=`no' must precede *ANY*  %
+%   line containing the text \begin{verbatim} !                         %
+%===============================================================
+%
+\usepackage{fontspec}
+\usepackage{xunicode}
+\usepackage{xltxtra}
+\XeTeXlinebreaklocale "en"
+\defaultfontfeatures{Mapping=tex-text}
+%\usepackage{hyperref} 
+
+% Colour hyperlinks: 
+\usepackage{xcolor}
+\hypersetup{
+    colorlinks=true,
+    linkcolor={blue!80!black},
+    urlcolor={blue!60!black},
+    citecolor={green!50!black}
+}
+
+% Suppress Figure 1 etc. 
+\usepackage{caption}
+\captionsetup[figure]{labelformat=empty}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[compact]{titlesec}
+% \hyphenation{}
+\titleformat{\section}{\Large\sffamily}{\thesection}{0.4em}{}
+\titleformat{\subsection}{\large\sffamily}{\thesubsection}{0.3em}{}
+\titleformat{\subsubsection}{\normalsize\sffamily}{\thesubsubsection}{0.5em}{}
+%%%%%%%%%%%%
+\titlespacing{\section}{0em}{2em}{0em}
+\titlespacing{\subsection}{0em}{1em}{0em}
+\titlespacing{\subsubsection}{0em}{0.5em}{0em}
+%%%%%%%%%%%%
+
+
+% Modify format of Table Of Contents:
+\usepackage[]{tocloft}
+% \usepackage{ulem}  % NO. changes \emph to underlining!
+\renewcommand{\cfttoctitlefont}{\hfill\huge\sf}  % Big "Contents" title
+\renewcommand{\cftaftertoctitle}{\hfill} % and hfill * 2 centres title. 
+\renewcommand{\cftsecfont}{\sf\large}        % section titles in SF, Large.
+\renewcommand{\cftsubsecfont}{\sf}             % subsections are SF
+\renewcommand{\cftsubsecpagefont}{\sf}    % page numbers in sans serif
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%% the following fails to fix the irritating utf16 messages.
+% \hypersetup{unicode=false}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language british
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "NotoSerifRegular" "DejaVu Serif"
+\font_sans "NotoSansLight" "DejaVu Sans"
+\font_typewriter "beramono" "DejaVu Sans Mono"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 90
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize 9
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder true
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\boxbgcolor #1c71d8
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style british
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Democratising Memories
+\end_layout
+
+\begin_layout Subtitle
+Programming Part XV:
+ Where did the sociable squirrel hide her nuts?
+\end_layout
+
+\begin_layout Author
+
+\family sans
+\size small
+Dr Jo
+\end_layout
+
+\begin_layout Date
+
+\family sans
+\size footnotesize
+2026-11-22
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/Eastern_Grey_Squirrel_with_Acorns.webp
+	scale 28
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Below
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset CommandInset href
+LatexCommand href
+name "Eastern grey squirrel"
+target "https://commons.wikimedia.org/wiki/File:Eastern_Grey_Squirrel_with_Acorns.jpg"
+literal "false"
+
+\end_inset
+
+ with acorns
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Picture of a grey squirrel with a question-mark-shaped tail sitting on a wooden beam and clutching an acorn.
+ In front of her are more acorns.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+First up,
+ careful readers will have noticed that the gendering of the above question immediately removes a potential source of semantic confusion.
+ But,
+ to business \SpecialChar ldots
+
+\end_layout
+
+\begin_layout Standard
+Anyone who has used Excel knows how convenient it is to think in terms of rows and columns.
+ Sometimes,
+ we even get this right.
+ But there are a few catches.
+ Consider the following crude code,
+ written in my little language 
+\series bold
+\emph on
+Zyzyxia
+\series default
+\emph default
+:
+\end_layout
+
+\begin_layout Quote
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+%
+\end_layout
+
+\begin_layout Plain Layout
+
+% Dogwagger 
+\end_layout
+
+\begin_layout Plain Layout
+
+{
+\backslash
+footnotesize
+\backslash
+begin{verbatim}
+\end_layout
+
+\begin_layout Plain Layout
+
+    GRID <Planets> 
+\end_layout
+
+\begin_layout Plain Layout
+
+( (<I:planet> <T:name> <F:period> <F:mass> <F:gravity> <J:moons>)   
+\end_layout
+
+\begin_layout Plain Layout
+
+  (1         <Mercury>    87.97~   0.055~    0.38~      :0  )
+\end_layout
+
+\begin_layout Plain Layout
+
+  (2           <Venus>   224.70~   0.815~    0.904~     :0  )
+\end_layout
+
+\begin_layout Plain Layout
+
+  (3           <Earth>   365.26~   1.0~      1.0~       :1  )
+\end_layout
+
+\begin_layout Plain Layout
+
+  (4            <Mars>   687.0~    0.107~    0.379~     :2  )
+\end_layout
+
+\begin_layout Plain Layout
+
+  (5         <Jupiter>  4332.6~  317.8~      2.528~   :115  )   
+\end_layout
+
+\begin_layout Plain Layout
+
+  (6          <Saturn> 10755.7~   95.16~     1.065~   :293  )
+\end_layout
+
+\begin_layout Plain Layout
+
+  (7          <Uranus> 30688.5~   14.54~     0.886~    :29  )
+\end_layout
+
+\begin_layout Plain Layout
+
+  (8         <Neptune> 60195~     17.15~     1.149~    :16  )
+\end_layout
+
+\begin_layout Plain Layout
+
+)
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{verbatim}}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This makes a 
+\emph on
+universally available
+\emph default
+ table (‘grid’) that stores information about our current planets.
+ Some information is assumed,
+ like the units—
+the period is obviously in Earth days,
+ which is clumsy;
+ the mass is in Earth masses,
+ and similarly for gravity.
+ You can see that each column header even more clumsily has a type:
+ T for text,
+ F for float,
+ I for integer and J for a small (32-bit) integer,
+ under the reasonable assumption that planets don’t have more than 2 billion or so moons.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+We might observe at this point that the 64-bit integer status of the planet column is more than mildly ridiculous.
+ Unless,
+ for example,
+ we create a Star grid,
+ populate it with stars in the Milky Way,
+ and have Planets refer to it.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We can now access information about a planet,
+ using instructions like:
+\end_layout
+
+\begin_layout Quote
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+%
+\end_layout
+
+\begin_layout Plain Layout
+
+% Dogwagger 
+\end_layout
+
+\begin_layout Plain Layout
+
+{
+\backslash
+footnotesize
+\backslash
+begin{verbatim}
+\end_layout
+
+\begin_layout Plain Layout
+
+MATCH <period> <Planets> <EQ> <Mercury> <name>
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{verbatim}}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This reads along the lines of “
+\family typewriter
+MATCH
+\family default
+ the period of one of the planets where (equals) Mercury the name.” We can do slightly more sophisticated operations too.
+ For example:
+\end_layout
+
+\begin_layout Quote
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+%
+\end_layout
+
+\begin_layout Plain Layout
+
+% Dogwagger 
+\end_layout
+
+\begin_layout Plain Layout
+
+{
+\backslash
+footnotesize
+\backslash
+begin{verbatim}
+\end_layout
+
+\begin_layout Plain Layout
+
+FILTER <ManyMoons> <Planets> <GTR> 2 <moons>
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{verbatim}}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We’ve now created a child grid called <ManyMoons> with 4 rows.
+ It has the same columns,
+ but just 4 rows.
+ For example,
+ if we say:
+\end_layout
+
+\begin_layout Quote
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+%
+\end_layout
+
+\begin_layout Plain Layout
+
+% Dogwagger 
+\end_layout
+
+\begin_layout Plain Layout
+
+{
+\backslash
+footnotesize
+\backslash
+begin{verbatim}
+\end_layout
+
+\begin_layout Plain Layout
+
+COL <ManyMoons> <name>
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{verbatim}}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\SpecialChar ldots
+ it will spit out the list (Jupiter Saturn Uranus Neptune).
+ There are lots of other things we can do to a grid:
+ we can add a new row using the 
+\family typewriter
+NEW
+\family default
+ command;
+ we can 
+\family typewriter
+APPEND
+\family default
+ rows from another grid,
+ provided they have the same columns;
+ we can 
+\family typewriter
+ATTACH
+\family default
+ a new column.
+ We can even 
+\family typewriter
+KILL
+\family default
+ a column,
+ under certain circumstances.
+ But we’re not that interested in these operations at present.
+ I have more broad brush-strokes to paint.
+\end_layout
+
+\begin_layout Section*
+Sharing
+\end_layout
+
+\begin_layout Standard
+You can see that—
+were you to share the above information widely—
+you likely wouldn’t have to update it too often.
+ But there are still catches.
+ We may wish to refine our (sidereal) 
+\begin_inset CommandInset href
+LatexCommand href
+name "orbital periods"
+target "https://en.wikipedia.org/wiki/Orbital_period"
+literal "false"
+
+\end_inset
+
+,
+ or other floating point values in the table.
+ And heck,
+ new moons are being discovered all the time.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+There are also dissenters,
+ for example those who claim that certain near-Earth objects in resonance with Earth are ‘second minimoons’—
+as initially popularised by the TV show QI,
+ which later concluded that the Earth has 
+\begin_inset CommandInset href
+LatexCommand href
+name "no moons"
+target "https://www.youtube.com/watch?v=7qZWM8Aatb8"
+literal "false"
+
+\end_inset
+
+ :)
+\end_layout
+
+\end_inset
+
+ If we wanted to bring General Relativity into focus,
+ we might wish to say something like:
+\end_layout
+
+\begin_layout Quote
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+%
+\end_layout
+
+\begin_layout Plain Layout
+
+% Dogwagger 
+\end_layout
+
+\begin_layout Plain Layout
+
+{
+\backslash
+footnotesize
+\backslash
+begin{verbatim}
+\end_layout
+
+\begin_layout Plain Layout
+
+MODIFY <after_planets> <Planets> 1 <period> 87.969257~
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{verbatim}}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+If you have old copies squirrelled away somewhere,
+ things can become confusing or even misleading.
+ But there’s worse to come.
+ Let’s say we have a second grid,
+ one that contains all of the current moons in the Solar System.
+ It makes sense to link this new grid to the old,
+ by having it contain a column for “the planet being orbited”.
+\end_layout
+
+\begin_layout Standard
+It also makes sense to use the numerical ID of the planet in the first column of 
+\series bold
+Planets
+\series default
+.
+ If you know something about relational databases,
+ you’ll recognise that the <planet> column in 
+\series bold
+Planets
+\series default
+ is a 
+\emph on
+primary key
+\emph default
+,
+ and the reference to it in our new 
+\series bold
+Moons
+\series default
+ table is a 
+\emph on
+foreign key.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/NoSQL.webp
+	scale 28
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Below
+
+\begin_layout Plain Layout
+
+\size footnotesize
+(From a 
+\begin_inset CommandInset href
+LatexCommand href
+name "past post"
+target "https://drjo.substack.com/p/on-being-normal"
+literal "false"
+
+\end_inset
+
+)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+A graphic making great play of variants on the term ‘NoSQL’ from 1970 (it doesn’t exist),
+ through the NoSQL fads,
+ until the 2010s (abandon it;
+ No,
+ just use SQL).
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+A ubiquitous problem
+\end_layout
+
+\begin_layout Standard
+Can you see that immediately there’s a problem?
+ Were we to add a newly discovered moon to the list,
+ we’d presumably have no problem inserting the new moon into the Moons table.
+ But we’d need to remember to add the new moon to the total in the 
+\series bold
+moons
+\series default
+ column of 
+\series bold
+Planets
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+It’s this sort of thing that led database developers in the 1970s to develop 
+\begin_inset CommandInset href
+LatexCommand href
+name "normalisation rules"
+target "https://drjo.substack.com/p/on-being-normal"
+literal "false"
+
+\end_inset
+
+.
+\begin_inset script superscript
+
+\begin_layout Plain Layout
+⌘
+\end_layout
+
+\end_inset
+
+ It is also this sort of thing that still often leads to cockups with modern databases,
+ made by developers who once paid lip service to the rules,
+ while secretly cherishing the idea that this was all BS,
+ and what we really need is ‘denormalised’ NoSQL tables because sometimes they can be faster!
+\end_layout
+
+\begin_layout Standard
+In fact,
+ wherever the same information is represented in two places—
+there are effectively two copies—
+we open up a world of potential pain.
+ Crafting databases is only easy if you’re doing it wrong.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/The_Solar_System-large.webp
+	lyxscale 76
+	scale 20
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Below
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset CommandInset href
+LatexCommand href
+name "Solar System"
+target "https://commons.wikimedia.org/wiki/File:The_Solar_Sistem.png"
+literal "false"
+
+\end_inset
+
+ eye candy (not to scale,
+ obviously)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+A multiplicity of objects within the Solar System.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Shared memories
+\end_layout
+
+\begin_layout Standard
+Things become even more interesting when participants in shared information are separated in space and time.
+ We’ve already worked out that caching an old copy can be a bad thing;
+ when it takes time for data to be moved around,
+ and up-to-date information is vital,
+ this problem is exacerbated.
+ Especially if you’re dealing with,
+ say,
+ bank accounts rather than planetary moons.
+\end_layout
+
+\begin_layout Standard
+The traditional rules for updates of database tables have therefore been rather carefully codified.
+ They emphasise 
+\begin_inset CommandInset href
+LatexCommand href
+name "four properties"
+target "https://dl.acm.org/doi/epdf/10.1145/289.291"
+literal "false"
+
+\end_inset
+
+:
+ atomicity,
+ consistency,
+ isolation and durability (ACID).
+ Atomicity means that a 
+\emph on
+transaction
+\emph default
+ either succeeds completely or fails completely.
+ If you have a transaction that is made up of components,
+ you can’t let one component succeed and another dependent component fail.
+ Consider a banking application where money is taken out of one account and deposited in another.
+ You’re in a world of pain if just the first component of that transaction succeeds.
+ At the end of a transaction,
+ the result is committed;
+ the only alternative is complete failure,
+ with a reset to the state immediately prior to the start of the transaction.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Consistency
+\emph default
+ means that pre-specified rules are met.
+ Banking again:
+ an extension of our atomicity requirement might be that we have balances that must always add up.
+ 
+\emph on
+Isolation
+\emph default
+ prevents unwanted interactions between two transactions that act on the same record—
+for example,
+ if a second user reads an acts on an intermediate state during one atomic transaction,
+ there is the possibility that this action will cause trouble.
+ 
+\emph on
+Durability
+\emph default
+ implies that all changes are permanent,
+ once committed.
+\end_layout
+
+\begin_layout Standard
+These principle apply wherever data are shared.
+ Surely,
+ we can try to be more relaxed in some ways (BASE—
+basically available,
+ soft state,
+ eventually consistent) but then there’s the chance that you will access data that are at least temporarily inconsistent.
+\end_layout
+
+\begin_layout Standard
+There is no reason to think that generally,
+ if you have a program with interacting components,
+ it is remotely sensible 
+\emph on
+not
+\emph default
+ to adhere to ACID rules.
+ There is an infinity of ways to get this wrong.
+ Just because the underlying database does ACID right,
+ also does not imply that all the interacting processes will engineer things properly.
+ This is part of the “functional layer” | “information layer” divide 
+\begin_inset CommandInset href
+LatexCommand href
+name "we examined before"
+target "https://drjo.substack.com/i/184290811/so-whats-the-alternative"
+literal "false"
+
+\end_inset
+
+.
+\begin_inset script superscript
+
+\begin_layout Plain Layout
+⌘
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Simple
+\end_layout
+
+\begin_layout Standard
+Although we’ve seen the practical problem of planets and moons,
+ this may all seem a bit abstract.
+ Practically,
+ 
+\series bold
+\emph on
+Zyzyxia
+\series default
+\emph default
+ has things easier than most.
+ First,
+ it’s currently written in JavaScript,
+ which pretty much only pretends to be multi-threaded.
+ Second,
+ when I started writing 
+\series bold
+\emph on
+Zyzyxia
+\series default
+\emph default
+ 20 years ago,
+ features like ‘web workers’ were a thing of the future.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Web workers were only introduced in around 2009 and standardised a few years later;
+ Promises were standardised in ES2015,
+ with await and async brought in in 2017.
+\end_layout
+
+\end_inset
+
+ So I stuck to simple stuff like timers and event loops,
+ which were there from the start.
+ The scope for stuffing things up locally is limited.
+\end_layout
+
+\begin_layout Standard
+Second,
+ information storage in 
+\series bold
+\emph on
+Zyzyxia
+\series default
+\emph default
+ is simple.
+ If you’re not using immutable ‘variables’ (WORM—
+Write Once Read Many),
+ then you store information in and retrieve it from a shared grid.
+ That’s it!
+ (You still need rules,
+ of course).
+\end_layout
+
+\begin_layout Standard
+Third,
+ if you make a grid locally,
+ it’s kept locally.
+ But it’s possible to create a grid by connecting to a database—
+and then the grid is simply an image of part or even the whole of a database table.
+ Modify it,
+ and you modify the underlying database.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+With appropriate,
+ fine-grained permissions,
+ of course.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Generally,
+ what you have in a grid depends on what you want to do.
+ For example,
+ as 
+\series bold
+\emph on
+Zyzyxia
+\series default
+\emph default
+ was initially built around a ‘free electronic health record’,
+ you’ll often see references to a moderately complex 
+\series bold
+\emph on
+f
+\emph default
+ehr
+\series default
+ database.
+\end_layout
+
+\begin_layout Section*
+The commons
+\end_layout
+
+\begin_layout Standard
+Here’s where 
+\series bold
+\emph on
+Zyzyxia
+\series default
+\emph default
+ diverges.
+ I’m absolutely certain that some smart programmers reading the following will be utterly convinced that I’ve taken leave of my senses.
+\end_layout
+
+\begin_layout Standard
+But let’s slug on,
+ anyway.
+ The first thing we need to be sure about is that shared information is a 
+\emph on
+commons
+\emph default
+.
+ What do I mean by this?
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Commons"
+target "https://en.wikipedia.org/wiki/Commons"
+literal "false"
+
+\end_inset
+
+ are shared cultural and natural resources that are,
+ well,
+ held in common.
+\end_layout
+
+\begin_layout Standard
+Any commons is vulnerable.
+ Greedy people can take more than their fair share.
+ Wealthy landowners with influence over the law can fence off parts of the commons and appropriate it for their own personal usage.
+ Everyone can over-utilise the commons and despoil it,
+ or change it in ways that impair usage by others.
+\end_layout
+
+\begin_layout Standard
+We can however handle “sharing of the commons” by establishing rules about its management.
+ Effectively,
+ wherever we’re sharing information,
+ we need rules.
+ Some rules will naturally work better than others—
+but what could be better than where the programs or program components are all under your control,
+ so that you can establish fair and even optimal rules about disposition of resources?
+\end_layout
+
+\begin_layout Standard
+For example,
+ if you work out that there is a potential problem with updating things,
+ then you can flexibly establish rules.
+ If there is a requirement related to completion of a transaction,
+ you need to do three things:
+ identify the problem,
+ make relevant rules,
+ and ensure they are respected.
+ This is more a principle of a life well lived,
+ than simply one of programming.
+\end_layout
+
+\begin_layout Section*
+Squirrels,
+ then
+\end_layout
+
+\begin_layout Standard
+There’s one other problem,
+ however,
+ and it’s a doozy.
+ It’s the problem where the sociable squirrel stores her nuts.
+\end_layout
+
+\begin_layout Standard
+We should at this point observe that when squirrels are observed in the wild,
+ they have two main “
+\begin_inset CommandInset href
+LatexCommand href
+name "caching strategies"
+target "https://www.wildlifeonline.me.uk/questions/answer/what-controls-the-caching-behaviour-of-squirrels-and-how-do-they-find-their-bur"
+literal "false"
+
+\end_inset
+
+”.
+ The first is “larder hoarding”—
+they put all of their nuts in one location,
+ and then guard this ferociously.
+ This is advantageous,
+ because they don’t have to wander around finding small caches,
+ and remember where everything is.
+ Where larder hoarding is not feasible,
+ squirrels use scatter hoarding.
+ Like object-oriented programmers,
+ they hide their nuts (information) all over the place.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Squirrels may even go to great lengths to deceive observers into believing they’re making a cache,
+ when actually they’re not.
+ 
+\end_layout
+
+\end_inset
+
+ But moving on \SpecialChar ldots
+
+\end_layout
+
+\begin_layout Standard
+Traditional texts on programming are very big on information hiding.
+ the general idea here seems to be that there’s a lot hidden under the hood.
+ This is how many large systems are built,
+ and the logic seems impeccable,
+ on the surface.
+\end_layout
+
+\begin_layout Standard
+The end-user should never be concerned about the deeper layers of a program.
+ They need only worry about the interface,
+ and the things that this provides.
+ Mere mechanisms can change,
+ and should therefore be hidden away—
+including all of the variables and functions that are needed to provide that surface layer.
+ And this is all appropriate.
+\end_layout
+
+\begin_layout Standard
+The worry here is,
+ of course,
+ that if you expose those hidden workings,
+ people being what they are will inevitably use the values and algorithms and whatnot,
+ come to depend on them—
+and then things will break when the internal workings change.
+\end_layout
+
+\begin_layout Standard
+Can you see that this perception conflates two things \SpecialChar ldots
+
+\end_layout
+
+\begin_layout Enumerate
+Understanding how things work internally?
+\end_layout
+
+\begin_layout Enumerate
+Using and depending on those “internal workings”?
+\end_layout
+
+\begin_layout Standard
+With this in mind,
+ let’s take a slight detour.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage pagebreak
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Kerckhoffs’ principle
+\end_layout
+
+\begin_layout Standard
+Kerckhoffs’ is a principle in cryptography.
+ It is so often misunderstood that I’m sure not a few people will accuse me of misinterpreting it.
+ The idea here is that a cryptographic system must be secure,
+ even if everything apart from the key is public knowledge.
+ “There is no security through obscurity”.
+\end_layout
+
+\begin_layout Standard
+There’s a deduction here that makes everyone but seasoned cryptographers uneasy.
+ It’s that for best security,
+ you must allow everything other than the key to become public knowledge:
+ how the working bits of the cryptography are actually put together.
+\end_layout
+
+\begin_layout Standard
+That last sentence does not deserve an exclamation mark.
+ But anyone apart from a capable cryptographer will insert an exclamation mark!
+ You see,
+ they will still cherish in their bosom the residual notion that there is still some security through obscurity,
+ despite this being negated by Kerckhoffs’.
+ If we are forced to put it all out there,
+ this also forces us and other people to examine the entire system,
+ and determine its vulnerabilities.
+\end_layout
+
+\begin_layout Standard
+But here’s an extension that will rile some.
+ The same principle also applies to secret values stored within components of programs.
+ If it’s “all out there”,
+ there are multiple consequences:
+\end_layout
+
+\begin_layout Enumerate
+Every component of every process is available for scrutiny,
+ including mysterious ways that publicly available values are derived.
+\end_layout
+
+\begin_layout Enumerate
+We replace “the importance of not looking for/exposing hidden variables” with the reasonable need not to mess with stuff that is visible but clearly demarcated as “don’t fiddle”,
+ which is more exacting,
+ and more honest.
+\end_layout
+
+\begin_layout Enumerate
+We are compelled to establish common principles of management that are simple,
+ sensible and explicit.
+\end_layout
+
+\begin_layout Standard
+We replace unnecessary information hiding with grown up,
+ responsible use of shared information,
+ based on established contracts.
+ So the answer to the question “Where did the sociable squirrel store her nuts?” is obvious:
+\end_layout
+
+\begin_layout Quote
+\align center
+
+\emph on
+The sociable squirrel stores her nuts in plain sight.
+\end_layout
+
+\begin_layout Standard
+Programmers are not squirrels—
+or if they are,
+ they should be sociable ones.
+ I’ve tried to emphasise this principle as a design principle,
+ and yes,
+ I know it’s crazy.
+ There are no hidden verbs.
+ There are no hidden Nouns.
+ There are no hidden grids,
+ either.
+\end_layout
+
+\begin_layout Standard
+At this point,
+ you’re allowed to laugh!
+\end_layout
+
+\begin_layout Standard
+You can even scoff.
+ As long as you make this scoffing explicit,
+ of course.
+ Then you will be participating appropriately.
+\end_layout
+
+\begin_layout Standard
+
+\family sans
+➵
+\family default
+ In my next post,
+ we’ll look at how to build widgets,
+ and interact with them.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace defskip
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+My 2c,
+ Dr Jo.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace defskip
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset script superscript
+
+\begin_layout Plain Layout
+⌘
+\end_layout
+
+\end_inset
+
+ As most of the links in the above are references to past posts,
+ I’ve ignored my usual convention of flagging them with this ‘of interest’ symbol,
+ to keep the text a bit cleaner.
+\end_layout
+
+\begin_layout Quotation
+Copyright © 2026 JM van Schalkwyk
+\end_layout
+
+\begin_layout Quotation
+\begin_inset VSpace defskip
+\end_inset
+
+
+\end_layout
+
+\begin_layout Quotation
+This work is licensed under the 
+\begin_inset CommandInset href
+LatexCommand href
+name "Zyzyxia Public Licence, version 1"
+target "https://drjo.substack.com/p/zyzyxia-public-licence"
+literal "false"
+
+\end_inset
+
+.
+ You may convey it only together with its 
+\begin_inset CommandInset href
+LatexCommand href
+name "Corresponding Literate Source Document"
+target "https://github.com/jvanschalkwyk/zyzyxia/blob/main/Programming_part_15.lyx"
+literal "false"
+
+\end_inset
+
+,
+ as that Licence requires.
+ All rights are reserved in respect of AI Training Use,
+ including for the purposes of any text-and-data-mining exception or opt-out provision under applicable law.
+ Submitting this work as input to a Generative AI System is prohibited.
+\end_layout
+
+\end_body
+\end_document

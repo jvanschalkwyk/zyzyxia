@@ -1,0 +1,1495 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrartcl
+\begin_preamble
+% SPDX-FileCopyrightText: 2026 JM van Schalkwyk
+% SPDX-License-Identifier: LicenseRef-Zyzyxia-1
+
+% for: LaTeX DogWagger version=`4.0.1' fileTarget=`code/part_16_trivial.whole' startComment=`==' noWarn=`yes'
+%========================================================================
+% LaTeX Dogwagger takes LaTeX files and pulls out verbatim comments,    %
+% concatenating the text enclosed in these verbatim comments            %
+% into executable code. Copyright (C) J van Schalkwyk, 2005.            %
+% LaTeX Dogwagger is made available under the GNU Public Licence (GPL). %
+% To NOT include a particular verbatim section, a comment line          %
+%   containing the text: DogWagger dogsAllowed=`no' must precede *ANY*  %
+%   line containing the text \begin{verbatim} !                         %
+%===============================================================
+%
+\usepackage{fontspec}
+\usepackage{xunicode}
+\usepackage{xltxtra}
+\XeTeXlinebreaklocale "en"
+\defaultfontfeatures{Mapping=tex-text}
+%\usepackage{hyperref} 
+
+% Colour hyperlinks: 
+\usepackage{xcolor}
+\hypersetup{
+    colorlinks=true,
+    linkcolor={blue!80!black},
+    urlcolor={blue!60!black},
+    citecolor={green!50!black}
+}
+
+% Suppress Figure 1 etc. 
+\usepackage{caption}
+\captionsetup[figure]{labelformat=empty}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[compact]{titlesec}
+% \hyphenation{}
+\titleformat{\section}{\Large\sffamily}{\thesection}{0.4em}{}
+\titleformat{\subsection}{\large\sffamily}{\thesubsection}{0.3em}{}
+\titleformat{\subsubsection}{\normalsize\sffamily}{\thesubsubsection}{0.5em}{}
+%%%%%%%%%%%%
+\titlespacing{\section}{0em}{2em}{0em}
+\titlespacing{\subsection}{0em}{1em}{0em}
+\titlespacing{\subsubsection}{0em}{0.5em}{0em}
+%%%%%%%%%%%%
+
+
+% Modify format of Table Of Contents:
+\usepackage[]{tocloft}
+% \usepackage{ulem}  % NO. changes \emph to underlining!
+\renewcommand{\cfttoctitlefont}{\hfill\huge\sf}  % Big "Contents" title
+\renewcommand{\cftaftertoctitle}{\hfill} % and hfill * 2 centres title. 
+\renewcommand{\cftsecfont}{\sf\large}        % section titles in SF, Large.
+\renewcommand{\cftsubsecfont}{\sf}             % subsections are SF
+\renewcommand{\cftsubsecpagefont}{\sf}    % page numbers in sans serif
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%% the following fails to fix the irritating utf16 messages.
+% \hypersetup{unicode=false}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language british
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "NotoSerifRegular" "DejaVu Serif"
+\font_sans "NotoSansLight" "DejaVu Sans"
+\font_typewriter "beramono" "DejaVu Sans Mono"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 90
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize 9
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder true
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\boxbgcolor #1c71d8
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style british
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Title
+The Eternal Sunshine of the Scrolling Mind
+\end_layout
+
+\begin_layout Subtitle
+Programming Part 16:
+ Doomscrolling
+\end_layout
+
+\begin_layout Author
+
+\family sans
+\size small
+Dr Jo
+\end_layout
+
+\begin_layout Date
+
+\family sans
+\size footnotesize
+2026-11-22
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/ugly_dog_tongue.webp
+	scale 28
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+A picture of a dog.
+ The less said,
+ the better.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+I was casting around,
+ trying to think of something sillier than the second silliest idea in the entire universe.
+ I found it.
+ But first \SpecialChar ldots
+
+\end_layout
+
+\begin_layout Section*
+The second silliest idea
+\end_layout
+
+\begin_layout Standard
+Another reason to defund theoretical physics—
+apart from its pertinacious tendency to hang onto String Theory long after its sell-by date—
+is that older physicists,
+ frustrated by their failure to improve on the Standard Model that came together in the 1970s,
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+They haven’t yet worked out that the third silliest idea in the universe is the pointlessness of trying to build quantum mechanics from the ground up using points—
+and therefore haven’t yet embraced point-free topology,
+ which is naturally pointless.
+\end_layout
+
+\end_inset
+
+ get drawn to philosophy,
+ which they then proceed to do very badly.
+\end_layout
+
+\begin_layout Standard
+Because,
+ fundamentally,
+ they are still human,
+ they are often sucked into one of three wells of despair:
+\end_layout
+
+\begin_layout Itemize
+Solipsism
+\end_layout
+
+\begin_layout Itemize
+Anthropic principles
+\end_layout
+
+\begin_layout Itemize
+\begin_inset CommandInset href
+LatexCommand href
+name "Reification"
+target "https://drjo.substack.com/i/167017056/synecdoche-reification-and-mind-projection"
+literal "false"
+
+\end_inset
+
+ of infinity.
+\end_layout
+
+\begin_layout Standard
+Many then sink into obscurity,
+ publishing progressively more obscure travesties of good science in increasingly obscure journals,
+ but a few stellar objects on the Main Sequence—
+physicists who have actually done some good physics that doesn’t involve String Theory—
+do something far,
+ far worse.
+\end_layout
+
+\begin_layout Standard
+They get drawn towards all three of those gravity wells,
+ and worse still,
+ inexpertly embrace biology.
+ The resulting distorted attempts at biological philosophy never end well,
+ so let’s waste a few cautionary paragraphs on this combination:
+ arrogant,
+ older physicists and biology.
+\end_layout
+
+\begin_layout Standard
+Most prominent of all is 
+\series bold
+Roger Penrose
+\series default
+,
+ who 
+\begin_inset CommandInset href
+LatexCommand href
+name "lost it so comprehensively"
+target "https://drjo.substack.com/i/167163126/hameroff"
+literal "false"
+
+\end_inset
+
+⌘ that he tried to explain human consciousness by getting together with a fringe anesthesiologist called Stuart Hameroff and positing that room-temperature quantum physics operates in neurones to account for consciousness,
+ when combined with a dusting of 
+\begin_inset CommandInset href
+LatexCommand href
+name "Gödel"
+target "https://drjo.substack.com/p/the-eternal-sunshine-of-the-scrolling#:~:text=DRAW%20Yes%20BIND%20Click%20%3CMy%20button%3E%20%3C%20SAY%20%5B%2EHello%21%2E%5D%20%3E%20PUT%2042M%2045M%20%3CMy%20button%3E%20SIZE%2016M%2010M%20%3CMy%20button%3E%20WIDGET%20Button%20%3CMy%20button%3E%20%3CClick%20me%21%3E%20PAGE%20%3CMy%20new%20page"
+literal "false"
+
+\end_inset
+
+.⌘ He then spent a lot of effort trying to justify his a priori stream of belief.
+\end_layout
+
+\begin_layout Standard
+But this is all as nothing compared with,
+ yes,
+ the second silliest idea ever conceived:
+ the Boltzmann brain.
+ Something that combines all three:
+ infinity,
+ anthropic principles,
+ and ultimately solipsism.
+\end_layout
+
+\begin_layout Standard
+Victims of this mode of thought seem to reason thusly:
+\end_layout
+
+\begin_layout Enumerate
+In an infinite universe
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Assumed infinite universe that will forever be an untestable hypothesis!
+\end_layout
+
+\end_inset
+
+ that lasts forever,
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Extrapolated to last forever,
+ and also completely untestable.
+ Are you getting the flavour?
+\end_layout
+
+\end_inset
+
+ anything can happen,
+ right?
+\end_layout
+
+\begin_layout Enumerate
+In fact,
+ spontaneous hand-wavey fluctuations can result in any sort of thing just suddenly popping into existence,
+ and this can be of arbitrary complexity,
+ like,
+ well,
+ a brain.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Or a sort of brainish thing.
+ Remember,
+ they don’t know biology.
+ So who knows what they mean?
+\end_layout
+
+\end_inset
+
+ The fact that the universe is 
+\begin_inset CommandInset href
+LatexCommand href
+name "boringly homogeneous"
+target "https://drjo.substack.com/p/fifty-years-of-darkness"
+literal "false"
+
+\end_inset
+
+ and not evidently prone to brains,
+ petunias and whales simply popping into existence is just because we haven’t waited around enough.
+\end_layout
+
+\begin_layout Enumerate
+Almost all of these “Boltzmann brains” will have inconsistent memories,
+ and also spontaneously pop out of existence after a few seconds (or whatever) but an infinitely tiny proportion will have an entirely consistent representation of an entire universe,
+ indistinguishable from the reality we perceive.
+ This may be infinitely unlikely but—
+
+\begin_inset CommandInset href
+LatexCommand href
+name "anthropic principles save the day"
+target "https://drjo.substack.com/p/adams-puddle"
+literal "false"
+
+\end_inset
+
+!⌘
+\end_layout
+
+\begin_layout Standard
+These physicists-turned-bad-philosophers then punt their ‘idea’ successfully.
+ First,
+ they publish papers on arXiv;
+ then they blog about it;
+ then they go on to make bad YouTube videos and publish even worse books.
+ Which sell,
+ at least in their hallucination of a local universe.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Or the local universe’s hallucination of them.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This is,
+ of course,
+ effectively a disguised
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Just as arguments about us “living in a simulation” are ultimately a 
+\begin_inset CommandInset href
+LatexCommand href
+name "disguised religious argument"
+target "https://drjo.substack.com/p/living-in-a-simulation"
+literal "false"
+
+\end_inset
+
+.⌘
+\end_layout
+
+\end_inset
+
+ solipsist argument—
+and presumably the sole Boltzmann brain here is the physicist,
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Or a transient representation of the physicist—
+things get even more confused at this point.
+\end_layout
+
+\end_inset
+
+ trying to convince everyone he’s just hallucinated into existence that he
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Vanishingly few are women.
+\end_layout
+
+\end_inset
+
+ is right,
+ or at least that he should be paid for the amusement value.
+ The philosophical counter-arguments are naturally that (a) this is a fetid load of dingoes’ kidneys;
+ (b) there’s very little value in indulging in solipsist arguments,
+ as by symmetry the person you are hallucinating is as likely to be hallucinating you and will,
+ with a probability over zero,
+ try to punch you in the face—
+or 
+\begin_inset CommandInset href
+LatexCommand href
+name "attack you with a poker"
+target "https://en.wikipedia.org/wiki/Wittgenstein%27s_Poker"
+literal "false"
+
+\end_inset
+
+;
+ and (c) by extension,
+ this is all based on untestable theories about infinity that just spontaneously arose in the fluctuating solipsist brain of the relevant physicist,
+ and can therefore be disregarded while we get on with living our lives.
+ Speaking of which we come to \SpecialChar ldots
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/Banksy_mobile_lovers.webp
+	scale 28
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Below
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Banksy:
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Mobile Lovers"
+target "https://banksyexplained.com/mobile-lovers-2014-2"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+The classic Banksy mural—
+two lovers gazing past one another at the screens of their cellphones,
+ which are illuminating their faces rather brilliantly.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+The Daftest Idea of All
+\end_layout
+
+\begin_layout Standard
+This is my penultimate post on programming—
+involving my esoteric language 
+\series bold
+\emph on
+Zyzyxia
+\series default
+\emph default
+.
+ Here’s 
+\begin_inset CommandInset href
+LatexCommand href
+name "the previous one"
+target "https://drjo.substack.com/p/democratising-memories"
+literal "false"
+
+\end_inset
+
+,⌘ which talks of squirrels and shared memory.
+ We now look at how to draw and interact with stuff on screen.
+ Which it seems we can actually do in our shared reality.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Or at the very least,
+ a pretty damn consistent facsimile of one that hasn’t winked out of existence quite yet.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+But one caution remains.
+ Quite the daftest thing in the entire known universe can now be seen on street corners,
+ in busy cafés,
+ and in fact everywhere you go.
+ Yep,
+ you got it from the title.
+ Infinite scrolling.
+ Now present on hand-held devices everywhere.
+\end_layout
+
+\begin_layout Standard
+Previously,
+ we 
+\begin_inset CommandInset href
+LatexCommand href
+name "explored and rejected"
+target "https://drjo.substack.com/p/almost-in-circles"
+literal "false"
+
+\end_inset
+
+⌘ the Orwellian idea of “linguistic relativism”,
+ that language strongly shapes our thinking.
+ Unfortunately,
+ there seems to be at least empiric evidence that we can’t as easily dismiss the related idea that our user interfaces (UIs) strongly shape our behaviour.
+\end_layout
+
+\begin_layout Standard
+Look around you at all the vacuous faces,
+ scrolling memes to infinity.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/Cerner_screenshot_example.webp
+	scale 20
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Below
+
+\begin_layout Plain Layout
+
+\size footnotesize
+An arbitrary 
+\begin_inset CommandInset href
+LatexCommand href
+name "medical GUI screenshot"
+target "https://cstcernerhelp.healthcarebc.ca/Patient_Chart/Tear_Off_Tool/Tear_Off_Tool_Overview.htm"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+A screenshot of a medical app demo,
+ combining twee name choices,
+ shades of green that if they have meaning will not sit well with deuteranopes,
+ craply homogeneous fonts,
+ fiddly detail,
+ and a popup menu with a component that has bidirectional scroll bars.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Bad at interfaces
+\end_layout
+
+\begin_layout Standard
+Now here’s the thing.
+ I’m really crap at graphic design.
+ I freely admit this.
+ But even I can work out that the average medical user interface presented to millions of clinicians around the world—
+an arbitrary example is shown above—
+is,
+ perhaps less than perfect.
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Okay. It’s objectively shit."
+target "https://pmc.ncbi.nlm.nih.gov/articles/PMC12206486/"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+It seems to me that there is a multiplicity of ways that you can muck things up.
+ Attempts at making medical interfaces seem to have embraced them all:
+\end_layout
+
+\begin_layout Itemize
+Excessive complexity
+\end_layout
+
+\begin_layout Itemize
+Bad choices of colours and fonts
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Starting in 1957,
+ Jock Kinneir and Margaret Calvert spent six years designing a legible sans typeface for UK roads.
+ At my place of work,
+ the chaps who set up our patient information system clearly spent at least six minutes choosing the worst possible typeface,
+ one where ‘6’ and ‘8’ are nearly identical,
+ among numerous other failings.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+And,
+ yes,
+ scroll bars.
+\end_layout
+
+\begin_layout Standard
+We know that the human brain is cognitively limited,
+ especially when it comes to short-term memory.
+ There you can retain a handful of unstructured concepts (
+\begin_inset CommandInset href
+LatexCommand href
+name "Traditionally"
+target "https://pubmed.ncbi.nlm.nih.gov/11515286/"
+literal "false"
+
+\end_inset
+
+ seven,
+ plus/minus two).
+ The eye is also smartly configured to focus on small areas of detail at any one time,
+ with just a general perception of the periphery.
+ So let’s flood the sensorium with badly-structured detail,
+ and add the burden of further hidden detail—
+with scroll bars.
+ When your brain is at its most precarious,
+ startle it with a pop-up.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Usually a gratuitous pop-up,
+ designed to irritate.
+ “This patient is intolerant of morphine (vomiting).
+ Are you SURE you want to administer fentanyl?
+ Please provide a reason.” But in among the alert fatigue,
+ you get—
+and dismiss “This patient is on linezolid.
+ Are you sure you want to administer fentanyl?”
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The worst examples also have both vertical and horizontal scroll bars—
+so there’s an area in the bottom right-hand corner of the virtual screen that you can only access by both horizontal and vertical scrolling.
+ Right.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/snomed_ct_tuberculosis.webp
+	scale 20
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Below
+
+\begin_layout Plain Layout
+
+\size footnotesize
+SNOMED CT institutionalises excessive complexity (
+\begin_inset CommandInset href
+LatexCommand href
+name "Search for tuberculosis"
+target "https://snomedbrowser.org/?perspective=full&conceptId1=404684003&edition=MAIN/2026-11-01&release=&languages=en"
+literal "false"
+
+\end_inset
+
+)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+A truly awful search screen which scrolls obscure terminology for a few hundred places and then invites you to click for more.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Part*
+The counter-argument
+\end_layout
+
+\begin_layout Standard
+I suppose there must be a coherent counter-argument,
+ perhaps one composed by a Boltzmann brain that has just popped into existence.
+ I’ve never really come across it.
+ I can see a few superficial arguments that might entice though.
+\end_layout
+
+\begin_layout Standard
+The obvious one is that “Medicine,
+ and many other disciplines too,
+ are inherently complex.
+ We need to present this complexity”.
+ A closely allied argument is “Well,
+ what would you have us do?
+ Create a vast number of sub-menus that need to be navigated,
+ some to a depth of seven or more,
+ with multiple clicks?” And as for the scroll-bars,
+ the argument might be something like “Medicine has long,
+ wide lists.
+ Get over it.”
+\end_layout
+
+\begin_layout Standard
+Must it be that complex,
+ though?
+ The juxtaposition of our cognitive limitations and complexity surely invites lots of attention to the medical UI that I mostly don’t see happening.
+ Surely this is precisely where careful design and appropriate ‘chunking’ and sub-menus can help.
+ How can we simplify interfaces?
+ How can we reduce complexity and make our representations of illness and its management more intuitive?
+\end_layout
+
+\begin_layout Standard
+Another argument in favour of scrolling might run like this:
+ “The concept of distinct pages is an unnatural consequence of the physical reality of books.
+ It makes much more sense to actually have infinite scrolling,
+ which is easy,
+ intuitive and preserves the natural continuity of the text.
+ Or of anything else,
+ for that matter.
+ You’re just biased because you’re used to paper books.”
+\end_layout
+
+\begin_layout Standard
+Just because I am by your estimation biased,
+ doesn’t mean I’m wrong.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/stroop.webp
+	scale 28
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Below
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset CommandInset href
+LatexCommand href
+name "The Stroop test"
+target "https://www.simplypsychology.org/stroop-effect.html"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+An instance of the Stroop test,
+ where some words are in the appropriate colour,
+ for example the word ‘Red’ in Red,
+ and others are inappropriate.
+ You are asked to determine the colour of each word,
+ not what it says.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Infinite scrolling
+\end_layout
+
+\begin_layout Quotation
+“
+\emph on
+Far out in the uncharted backwaters of the unfashionable end of the western spiral arm of the Galaxy lies a small unregarded yellow sun.
+ Orbiting this at a distance of roughly ninety-two million miles is an utterly insignificant little blue green planet whose ape-descended life forms are so amazingly primitive that they still think digital watches are a pretty neat idea.
+\emph default
+” ― 
+\series bold
+Douglas Adams
+\series default
+,
+ The Hitchhiker’s Guide to the Galaxy
+\end_layout
+
+\begin_layout Standard
+There is 
+\begin_inset CommandInset href
+LatexCommand href
+name "increasing evidence"
+target "https://hci.top/en/papers/mobilehci/121252/2023"
+literal "false"
+
+\end_inset
+
+ that 
+\begin_inset CommandInset href
+LatexCommand href
+name "engaging with media"
+target "https://journals.sagepub.com/doi/10.1177/0163443718810910"
+literal "false"
+
+\end_inset
+
+ that lacks “stopping cues” promotes very different behaviour.
+ Am I wrong in believing that at least some of this translates into how we should design interfaces around “chunking of information”?
+\end_layout
+
+\begin_layout Standard
+Can we learn from the indisputably addictive features of modern social media—
+likes,
+ popups,
+ autoplay,
+ and 
+\begin_inset CommandInset href
+LatexCommand href
+name "how easy it is to scroll effortlessly"
+target "https://www.mendeley.com/catalogue/ac75587d-6ed2-34c3-b98b-c33b64758818/"
+literal "false"
+
+\end_inset
+
+—
+what not to do in designing UIs that work better in high-intensity,
+ high-risk work?
+ I’d hope this is the case.
+\end_layout
+
+\begin_layout Standard
+With Medicine,
+ I’ve long believed that we need:
+\end_layout
+
+\begin_layout Enumerate
+Simple,
+ well-laid out interfaces that ‘chunk’ information.
+\end_layout
+
+\begin_layout Enumerate
+Appropriate sequential navigation across a small number of relevant screens,
+ with careful attention to structural detail.
+\end_layout
+
+\begin_layout Enumerate
+Widgets (and popups) that don’t get in the way.
+\end_layout
+
+\begin_layout Enumerate
+To leverage how our brains work.
+ In contrast,
+ it’s easy to create cognitive conflict that impairs interpretation of data,
+ nicely shown in the Stroop test pictured above.
+ Asked to name the colour of a word printed in a different colour takes surprising cognitive effort.
+\end_layout
+
+\begin_layout Enumerate
+A minimum of scrolling.
+ What you see is what you get.
+\end_layout
+
+\begin_layout Section*
+Dynamic widgets
+\end_layout
+
+\begin_layout Standard
+About three decades ago,
+ when I first encountered the document object model (DOM) and the associated HTML used to build webpages,
+ I rapidly realised that it was almost completely broken.
+ Quite apart from ludicrous complexity,
+ it was also initially inconsistent,
+ styling was monstrous,
+ and the emphasis seemed to be on static document structures.
+ Even worse,
+ “leaving it all to the browser to do most of the work” resulted in pages where layout was inconsistent and of arbitrary length,
+ with—
+yes,
+ naturally—
+scrolling.
+ Sometimes,
+ the page would automatically provide you with horizontal and vertical scroll bars.
+ If you built sub-components,
+ then they too could acquire internal scroll bars.
+ And so on.
+\end_layout
+
+\begin_layout Standard
+Some of the issues have been mitigated in subsequent revisions.
+ But long ago,
+ I resolved to change this as I saw fit,
+ with a few simple rules:
+\end_layout
+
+\begin_layout Enumerate
+All components—
+“widgets”—
+are created dynamically.
+ There’s no static,
+ underlying webpage.
+\end_layout
+
+\begin_layout Enumerate
+A given web page has dimensions of 100 × 100 whatever its aspect ratio.
+ Because we want precision,
+ this is 100M × 100M,
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+100M is 100,000,000,
+ which you can see as a percentage of the width or height.
+ A button of 12M by 7M is 12% of the width,
+ and 7% of the height.
+\end_layout
+
+\end_inset
+
+ which is precise enough for anyone.
+ You dynamically lay out your widgets using coordinates.
+ Scale as needed.
+\end_layout
+
+\begin_layout Enumerate
+Rather than scrolling,
+ chunk your information into pages.
+ Use this wisely.
+\end_layout
+
+\begin_layout Standard
+In 
+\series bold
+\emph on
+Zyzyxia
+\series default
+\emph default
+,
+ we might start with something like this:
+\end_layout
+
+\begin_layout Quote
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+%
+\end_layout
+
+\begin_layout Plain Layout
+
+% Dogwagger 
+\end_layout
+
+\begin_layout Plain Layout
+
+{
+\backslash
+footnotesize
+\backslash
+begin{verbatim}
+\end_layout
+
+\begin_layout Plain Layout
+
+   DRAW Yes
+\end_layout
+
+\begin_layout Plain Layout
+
+    BIND Click <My button> < SAY [.Hello!.] >
+\end_layout
+
+\begin_layout Plain Layout
+
+    PUT 42M 45M <My button> SIZE 16M 10M <My button>
+\end_layout
+
+\begin_layout Plain Layout
+
+  WIDGET Button <My button> <Click me!>
+\end_layout
+
+\begin_layout Plain Layout
+
+PAGE <My new page>
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{verbatim}}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+As always,
+ the entire block of code is parsed right-to-left (
+\begin_inset CommandInset href
+LatexCommand href
+name "POWER"
+target "https://drjo.substack.com/i/213376055/power"
+literal "false"
+
+\end_inset
+
+⌘),
+ so the new page is ultimately drawn by DRAW Yes at the top.
+ In between we make a Button widget,
+ size and place it,
+ and BIND a single click to the action of saying Hello.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+One little caution is that by default,
+ a click on a widget doesn’t get the same response again (there’s no ‘bounce’) unless you specify CLICK # in the response.
+ Otherwise,
+ you need to click somewhere else first.
+ 
+\end_layout
+
+\end_inset
+
+ We can condense a lot of the detail using a verb:
+\end_layout
+
+\begin_layout Quote
+
+\family typewriter
+button 42M 45M 16M 10M <My button> <Click me!>
+\end_layout
+
+\begin_layout Standard
+Here are some of the built-in widget types,
+ by the way:
+\end_layout
+
+\begin_layout Description
+A —
+a text 
+\family typewriter
+Area
+\family default
+ of several lines
+\end_layout
+
+\begin_layout Description
+B —
+a clickable 
+\family typewriter
+Button
+\end_layout
+
+\begin_layout Description
+C —
+a 
+\family typewriter
+Canvas
+\end_layout
+
+\begin_layout Description
+D —
+a 
+\family typewriter
+Date
+\family default
+ entry (S is a 
+\family typewriter
+Stamp
+\family default
+ that requires a time too)
+\end_layout
+
+\begin_layout Description
+E —
+a single line text 
+\family typewriter
+Entry
+\end_layout
+
+\begin_layout Description
+I —
+an 
+\family typewriter
+Image
+\end_layout
+
+\begin_layout Description
+L —
+a long vertical slider,
+ and W,
+ a wide horizontal slider
+\end_layout
+
+\begin_layout Description
+N —
+
+\family typewriter
+Number
+\family default
+ entry
+\end_layout
+
+\begin_layout Description
+P —
+
+\family typewriter
+Progress
+\family default
+ bar
+\end_layout
+
+\begin_layout Description
+Q —
+a coloured quadrilateral or 
+\family typewriter
+Quad
+\end_layout
+
+\begin_layout Description
+R —
+a 
+\family typewriter
+Radio
+\family default
+ button
+\end_layout
+
+\begin_layout Description
+T —
+plain 
+\family typewriter
+Text
+\family default
+ that’s not editable
+\end_layout
+
+\begin_layout Description
+V —
+a 
+\family typewriter
+Video
+\end_layout
+
+\begin_layout Description
+X —
+a check-box.
+\end_layout
+
+\begin_layout Standard
+And,
+ yes,
+ of course we can style things using CSS,
+ and move to and from pages,
+ and do rather a lot more with the variety of widgets—
+but all in a controlled manner.
+ We can even create canvas widgets,
+ and draw on them.
+ We can kill widgets and create new ones dynamically,
+ and change the binding so they react differently.
+\end_layout
+
+\begin_layout Standard
+But let’s not get too complex,
+ too quickly here.
+ Complexity shouldn't just pop out of the air like a Boltzmann brain.
+ It needs to be organised.
+ Without too much scrolling,
+ either.
+ I think we've scrolled enough for one day.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace defskip
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+My 2c,
+ Dr Jo.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace defskip
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\family sans
+➵
+\family default
+ Next week’s post is my final one in the programming series.
+ I wrap it up.
+\end_layout
+
+\begin_layout Standard
+The dog picture at the start is widely used and abused.
+ I've borrowed it before when discussing Boltzmann brains.
+ It seems strangely appropriate.
+\end_layout
+
+\begin_layout Standard
+⌘ This symbol is used to indicate posts where I've discussed the flagged topic in more detail.
+\end_layout
+
+\begin_layout Quotation
+Copyright © 2026 JM van Schalkwyk
+\end_layout
+
+\begin_layout Quotation
+\begin_inset VSpace defskip
+\end_inset
+
+
+\end_layout
+
+\begin_layout Quotation
+This work is licensed under the 
+\begin_inset CommandInset href
+LatexCommand href
+name "Zyzyxia Public Licence, version 1"
+target "https://drjo.substack.com/p/zyzyxia-public-licence"
+literal "false"
+
+\end_inset
+
+.
+ You may convey it only together with its 
+\begin_inset CommandInset href
+LatexCommand href
+name "Corresponding Literate Source Document"
+target "https://github.com/jvanschalkwyk/zyzyxia/blob/main/Programming_part_16.lyx"
+literal "false"
+
+\end_inset
+
+,
+ as that Licence requires.
+ All rights are reserved in respect of AI Training Use,
+ including for the purposes of any text-and-data-mining exception or opt-out provision under applicable law.
+ Submitting this work as input to a Generative AI System is prohibited.
+\end_layout
+
+\end_body
+\end_document

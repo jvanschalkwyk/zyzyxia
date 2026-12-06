@@ -1,0 +1,1055 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrartcl
+\begin_preamble
+% SPDX-FileCopyrightText: 2026 JM van Schalkwyk
+% SPDX-License-Identifier: LicenseRef-Zyzyxia-1
+
+% for: LaTeX DogWagger version=`4.0.1' fileTarget=`code/part_18_trivial.whole' startComment=`==' noWarn=`yes'
+%========================================================================
+% LaTeX Dogwagger takes LaTeX files and pulls out verbatim comments,    %
+% concatenating the text enclosed in these verbatim comments            %
+% into executable code. Copyright (C) J van Schalkwyk, 2005.            %
+% LaTeX Dogwagger is made available under the GNU Public Licence (GPL). %
+% To NOT include a particular verbatim section, a comment line          %
+%   containing the text: DogWagger dogsAllowed=`no' must precede *ANY*  %
+%   line containing the text \begin{verbatim} !                         %
+%===============================================================
+%
+\usepackage{fontspec}
+\usepackage{xunicode}
+\usepackage{xltxtra}
+\XeTeXlinebreaklocale "en"
+\defaultfontfeatures{Mapping=tex-text}
+%\usepackage{hyperref} 
+
+% Colour hyperlinks: 
+\usepackage{xcolor}
+\hypersetup{
+    colorlinks=true,
+    linkcolor={blue!80!black},
+    urlcolor={blue!60!black},
+    citecolor={green!50!black}
+}
+
+% Suppress Figure 1 etc. 
+\usepackage{caption}
+\captionsetup[figure]{labelformat=empty}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[compact]{titlesec}
+% \hyphenation{}
+\titleformat{\section}{\Large\sffamily}{\thesection}{0.4em}{}
+\titleformat{\subsection}{\large\sffamily}{\thesubsection}{0.3em}{}
+\titleformat{\subsubsection}{\normalsize\sffamily}{\thesubsubsection}{0.5em}{}
+%%%%%%%%%%%%
+\titlespacing{\section}{0em}{2em}{0em}
+\titlespacing{\subsection}{0em}{1em}{0em}
+\titlespacing{\subsubsection}{0em}{0.5em}{0em}
+%%%%%%%%%%%%
+
+
+% Modify format of Table Of Contents:
+\usepackage[]{tocloft}
+% \usepackage{ulem}  % NO. changes \emph to underlining!
+\renewcommand{\cfttoctitlefont}{\hfill\huge\sf}  % Big "Contents" title
+\renewcommand{\cftaftertoctitle}{\hfill} % and hfill * 2 centres title. 
+\renewcommand{\cftsecfont}{\sf\large}        % section titles in SF, Large.
+\renewcommand{\cftsubsecfont}{\sf}             % subsections are SF
+\renewcommand{\cftsubsecpagefont}{\sf}    % page numbers in sans serif
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%% the following fails to fix the irritating utf16 messages.
+% \hypersetup{unicode=false}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language british
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "NotoSerifRegular" "DejaVu Serif"
+\font_sans "NotoSansLight" "DejaVu Sans"
+\font_typewriter "beramono" "DejaVu Sans Mono"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 90
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize 9
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder true
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\boxbgcolor #1c71d8
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style british
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Zyzyxia,
+ unleashed
+\end_layout
+
+\begin_layout Subtitle
+Programming,
+ Part 18 (Final)
+\end_layout
+
+\begin_layout Author
+
+\family sans
+\size small
+Dr Jo
+\end_layout
+
+\begin_layout Date
+
+\family sans
+\size footnotesize
+2026-12-06
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/Lil_Red-small.webp
+	scale 30
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+A picture of a young Labrador puppy
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This is a supplement to my “Secret Squirrels” post.
+\end_layout
+
+\begin_layout Standard
+The picture above is meant to suggest that Zyzyxia is effectively just a puppy—
+despite some of its “genes” having been around for a couple of decades.
+ If you look at the literate source text,
+ which I’ll put up in a couple of months’ time,
+ then some of the code is pretty primitive:
+ for years,
+ it had to play nicely with MSIE6 :(
+\end_layout
+
+\begin_layout Standard
+Heck,
+ a lot of the JavaScript currently still specifies variables using ‘var’!
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/Zyzyxia_featureless.webp
+	scale 28
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Starting off
+\end_layout
+
+\begin_layout Standard
+If you navigate to \SpecialChar ldots
+
+\end_layout
+
+\begin_layout Quote
+\begin_inset CommandInset href
+LatexCommand href
+name "https://www.zyzyxia.org/"
+target "https://www.zyzyxia.org/"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\SpecialChar ldots
+ you can ‘log in’ without a password in two ways.
+ It’s best to have a keyboard and decent-sized screen,
+ especially if you’re going to use the tutorial.
+ You can then simply press F8.
+ But any modern browser should do the trick,
+ even on a smartphone,
+ where you can simply submit the username ‘guest’,
+ and click on the [Log in] button.
+\end_layout
+
+\begin_layout Standard
+This executes a small but sophisticated module called ‘demo’ that first loads the normal module,
+ a library of useful verbs;
+ demo then runs an internal script that sequentially tests for the presence of IndexedDB,
+ or if this fails,
+ localStorage.
+ On success,
+ it sets these up to fake a server,
+ with tables.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+A single,
+ currently undocumented COMMAND called TROVE handles pretty much all of this functionality.
+ It’s a work in progress,
+ given that I only wrote it in the last few weeks.
+ Eventually I’ll likely have an M mode that simply fakes the fake server in memory every time!
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The first time around,
+ you will see the command line,
+ and watch things progress as various internal tables are configured.
+ Seventy-five of them,
+ to be precise.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Most of these ‘tables’ are skeletal,
+ at present.
+ I hope to improve this.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The fun thing is that these should be retained (in IndexedDB,
+ or localStorage) so setup should be very rapid with subsequent logins,
+ which only transiently flash up the console.
+ You’ll then see an almost featureless screen,
+ like the one above.
+ 
+\end_layout
+
+\begin_layout Section*
+Boring,
+ eh?
+\end_layout
+
+\begin_layout Standard
+If you press F8 again,
+ then the console will appear.
+ On a cellphone,
+ you may need to expand the screen to view that central text—
+then tap on this text,
+ and the console will appear.
+\end_layout
+
+\begin_layout Standard
+As I’ve noted previously,
+ it may be more sensible and is surely more pleasant to work on a big screen,
+ and with a proper keyboard,
+ but Zyzyxia is fairly accommodating.
+ Once you have the console accessible:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/zyzyxia_console.webp
+	scale 28
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\SpecialChar ldots
+ then you can get down to business.
+\end_layout
+
+\begin_layout Standard
+The top section is where you enter your code;
+ below is the output section.
+ On most browsers,
+ if you look carefully at the pale orange entry section,
+ the bottom right corner of the rectangle is different.
+ You can drag it to enlarge the entry section,
+ accommodating lots of lines.
+\end_layout
+
+\begin_layout Standard
+Speaking of which,
+ it’s worth noting that pressing the Enter key doesn’t run the code.
+ It merely moves to the next line.
+ On a keyboard,
+ you need to hold down the Ctrl key,
+ and then press Enter to run.
+ Of course,
+ there’s no Ctrl key on a smartphone keyboard.
+ The solution is to tap the Enter key twice in rapid succession,
+ which will achieve the same effect.
+\end_layout
+
+\begin_layout Standard
+Note that pretty much everything in Zyzyxia is case sensitive.
+\end_layout
+
+\begin_layout Section*
+Some basics before the tutor
+\end_layout
+
+\begin_layout Standard
+If you pressed F8,
+ then that central red text reminder “ MODULE <tutor> ” will still be present.
+ If you now click on it,
+ the text will transfer to the console entry,
+ and you can run it.
+ Otherwise,
+ the console will be pristine,
+ as the displayed text eats itself up once you’ve clicked on it.
+\end_layout
+
+\begin_layout Standard
+But before you rush into the tutorial,
+ You may wish to play a bit.
+ Pretty much the simplest thing you can do is this:
+\end_layout
+
+\begin_layout Quote
+
+\family typewriter
+NAG <Hi!>
+\end_layout
+
+\begin_layout Standard
+Try it—
+submitting using Ctrl+Enter or rapidly pressing Enter twice.
+ More subtle is SAY:
+\end_layout
+
+\begin_layout Quote
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+%
+\end_layout
+
+\begin_layout Plain Layout
+
+% Dogwagger 
+\end_layout
+
+\begin_layout Plain Layout
+
+{
+\backslash
+footnotesize
+\backslash
+begin{verbatim}
+\end_layout
+
+\begin_layout Plain Layout
+
+  SAY <{:v {c {huge Hello world!}}}>
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{verbatim}}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This illustrates a few formatting tricks
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+More sophisticated still might be something like:
+\end_layout
+
+\begin_layout Plain Layout
+
+\family typewriter
+SAY <{m e^{i
+\backslash
+pi} -1 = 0}>
+\end_layout
+
+\end_inset
+
+ we’ll get to by and by in the tutorial,
+ but let’s instead play with widgets.
+ We’ll make a button.
+ Try this:
+\end_layout
+
+\begin_layout Quote
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+%
+\end_layout
+
+\begin_layout Plain Layout
+
+% Dogwagger myName=`button' dependsOn=`redraw' 
+\end_layout
+
+\begin_layout Plain Layout
+
+{
+\backslash
+footnotesize
+\backslash
+begin{verbatim}
+\end_layout
+
+\begin_layout Plain Layout
+
+  button 44M 44M 16M 12M <My button> <Click me!>
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{verbatim}}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Those co-ordinates are x,
+ y,
+ width and height;
+ where the screen is 100M by 100M.
+ Submit as usual,
+ with Ctrl+Enter.
+ This doesn’t do anything yet.
+ First we’ll give it something to do,
+ and then we’ll draw the button.
+\end_layout
+
+\begin_layout Quote
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+%
+\end_layout
+
+\begin_layout Plain Layout
+
+% Dogwagger myName=`redraw' 
+\end_layout
+
+\begin_layout Plain Layout
+
+{
+\backslash
+footnotesize
+\backslash
+begin{verbatim}
+\end_layout
+
+\begin_layout Plain Layout
+
+  redraw BIND Click <My button> < CLICK # NAG [.Hi!.] >
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{verbatim}}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Quote
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/Zyzyxia_click_me.webp
+	scale 28
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This demands a little explanation,
+ doesn’t it?
+ First,
+ see how the semi-transparent button overlays the console.
+ This overlay sometimes facilitates debugging.
+ Here,
+ you can click many times on the button,
+ and every time you’ll get the 
+\family typewriter
+NAG <Hi!>
+\family default
+ response.
+\end_layout
+
+\begin_layout Standard
+
+\family typewriter
+CLICK #
+\family default
+ allows this repeated clicking.
+ By default—
+to prevent multiple submissions—
+once you’ve clicked on a widget,
+ you need to click somewhere else,
+ or the widget won’t repeat.
+ But what about the convoluted internal 
+\family typewriter
+< NAG [.Hi!.] >
+\family default
+ ?
+\end_layout
+
+\begin_layout Standard
+This sort of 
+\family typewriter
+[.
+ stuff here .]
+\family default
+ convention allows code nesting,
+ so that—
+in an extreme example—
+we can set up a verb which sets up another verb.
+ You’ll encounter this early in the tutorials.
+ To delete your button widget,
+ you can now say:
+\end_layout
+
+\begin_layout Quote
+
+\family typewriter
+KILL Widget <My button>
+\end_layout
+
+\begin_layout Standard
+Play a bit.
+ Extensive help is also available.
+ Try:
+\end_layout
+
+\begin_layout Quote
+
+\family typewriter
+help <HELP>
+\end_layout
+
+\begin_layout Standard
+As always,
+ Zyzyxia is case-sensitive.
+ Next load the tutor.
+ You know the drill:
+\end_layout
+
+\begin_layout Quote
+
+\family typewriter
+MODULE <tutor>
+\end_layout
+
+\begin_layout Standard
+\SpecialChar ldots
+ followed by Ctrl+Enter,
+ or tapping Enter twice in rapid succession.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename images/Zyzyxia_tutor_welcome_screen.webp
+	lyxscale 50
+	scale 15
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+The tutor
+\end_layout
+
+\begin_layout Standard
+Things have changed!
+ On the right is a tutorial page.
+ Clicking on stuff in red transfers the relevant text to the console entry box on the left;
+ output will be below,
+ as usual.
+ The tutor should be pretty much self-explanatory.
+ There are simple navigation buttons.
+\end_layout
+
+\begin_layout Standard
+Clearly,
+ if you’re on a cellphone and disable the console using CNS No without giving yourself an out—
+for example,
+ a Button that does < CNS Yes >,
+ you’re stuck,
+ as you have no magic F8 salvation.
+\end_layout
+
+\begin_layout Standard
+There’s a wealth of other limitations.
+ I’m guilty of not keeping some of the documentation up to date.
+ There are also substantial gaps in Zyzyxia itself,
+ and it’s changed over time.
+ Over the course of the next few months,
+ I’ll try to fix a lot of these—
+I’ll then release the source code.
+\end_layout
+
+\begin_layout Section*
+How do I leave?
+\end_layout
+
+\begin_layout Quote
+
+\family typewriter
+EXIT Yes
+\end_layout
+
+\begin_layout Standard
+Now that you’ve got this far,
+ a final survey,
+ if you don’t mind \SpecialChar ldots
+
+\end_layout
+
+\begin_layout Quote
+[POLL HERE]
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+POLL
+\end_layout
+
+\begin_layout Plain Layout
+Are you interested in the source code?
+\end_layout
+
+\begin_layout Plain Layout
+No
+\end_layout
+
+\begin_layout Plain Layout
+Yes
+\end_layout
+
+\begin_layout Plain Layout
+No.
+ Are you mad or what?
+\end_layout
+
+\begin_layout Plain Layout
+Yes.
+ Emphatically yes!
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Credits
+\end_layout
+
+\begin_layout Standard
+If you try something like:
+\end_layout
+
+\begin_layout Quote
+
+\family typewriter
+factorial 500
+\end_layout
+
+\begin_layout Standard
+You’ll obtain a large number.
+ If you try 5000 instead,
+ you may have to wait a bit for the resulting humongous number!
+ Extended precision arithmetic has been around in Zyzyxia for ages,
+ all thanks to Mike Mclaughlin’s superb,
+ concise and meticulously documented ‘Big’ JavaScript library.
+\end_layout
+
+\begin_layout Quotation
+
+\family sans
+Big.
+ https://github.com/MikeMcl/big.js/
+\end_layout
+
+\begin_layout Quotation
+
+\family sans
+Copyright © <2025> Michael Mclaughlin
+\end_layout
+
+\begin_layout Quotation
+
+\family sans
+MIT Licence.
+\end_layout
+
+\begin_layout Standard
+There are faster routines out there,
+ but they are far less well documented.
+ Okay,
+ I have taken the code and stripped out the OO stuff;
+ I’ve also built in some ‘medium’ numbers where the computation is faster.
+ I likely should have simply used the original big.js,
+ but I wanted the control :)
+\end_layout
+
+\begin_layout Standard
+Sound uses Howler.
+ which is awesome.
+ Here I do pretty much just use howler.js.
+ Oh hey,
+ I really need to update the version—
+and er,
+ um,
+ did tweak the code ever so slightly.
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Sometimes I can’t help myself.
+\end_layout
+
+\end_inset
+
+ There’s a lot more that could be done here.
+\end_layout
+
+\begin_layout Quotation
+
+\family sans
+Howler.
+ https://github.com/goldfire/howler.js
+\end_layout
+
+\begin_layout Quotation
+
+\family sans
+Copyright (c) 2013-2020 James Simpson and GoldFire Studios,
+ Inc.
+\end_layout
+
+\begin_layout Quotation
+
+\family sans
+MIT Licence.
+\end_layout
+
+\begin_layout Standard
+Zyzyxia also has a fairly sophisticated internal markdown called myMD (‘mimed’).
+ To render LaTeX,
+ this uses the incomparable KaTeX,
+ specifically katex_min.js.
+\end_layout
+
+\begin_layout Quotation
+
+\family sans
+KaTeX.
+ https://katex.org/ from the Khan Academy.
+\end_layout
+
+\begin_layout Quotation
+
+\family sans
+Created by Emily Eisenberg and Sophie Alpert
+\end_layout
+
+\begin_layout Quotation
+
+\family sans
+MIT License.
+\end_layout
+
+\begin_layout Standard
+We would be a lot poorer without these simply awesome people and their magnificent contributions.
+ Thank you all.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace defskip
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+My 2c,
+ Dr Jo.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace defskip
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100col%"
+height "1pt"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Quotation
+Copyright © 2026 JM van Schalkwyk
+\end_layout
+
+\begin_layout Quotation
+\begin_inset VSpace defskip
+\end_inset
+
+
+\end_layout
+
+\begin_layout Quotation
+This work is licensed under the 
+\begin_inset CommandInset href
+LatexCommand href
+name "Zyzyxia Public Licence, version 1"
+target "https://drjo.substack.com/p/zyzyxia-public-licence"
+literal "false"
+
+\end_inset
+
+.
+ You may convey it only together with its 
+\begin_inset CommandInset href
+LatexCommand href
+name "Corresponding Literate Source Document"
+target "https://github.com/jvanschalkwyk/zyzyxia/blob/main/Programming_part_16.lyx"
+literal "false"
+
+\end_inset
+
+,
+ as that Licence requires.
+ All rights are reserved in respect of AI Training Use,
+ including for the purposes of any text-and-data-mining exception or opt-out provision under applicable law.
+ Submitting this work as input to a Generative AI System is prohibited.
+\end_layout
+
+\end_body
+\end_document
